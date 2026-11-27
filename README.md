@@ -10,7 +10,7 @@
 * 💻    Check out my projects in [Repositories](https://github.com/clin211?tab=repositories).
 * ✍️    Sharing technical explorations, engineering practices, and thoughts on AI-native development.
 * 💬    Feel free to ask me about **Rust, Go, AI Engineering, LLM, RAG, AI Agents, TypeScript, and Web Development**.
-* 📫    Contact me: **[forest.c211n@gmail.com](mailto:forest.c211@gmail.com)**
+* 📫    Contact me: **[forest.c211@gmail.com](mailto:forest.c211@gmail.com)**
 
 
 <div>
